@@ -24,6 +24,8 @@ Joe Rogan/Tim Ferriss/Shane Parrish 长对话、Decoding the Gurus 批评等 30+
 
 </div>
 
+> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/naval-skill/?utm_source=github&utm_medium=readme&utm_campaign=naval-skill) ｜ [English Guide →](https://www.huasheng.ai/en/skills/naval-skill/?utm_source=github&utm_medium=readme&utm_campaign=naval-skill)
+
 ---
 
 ## 效果示例
